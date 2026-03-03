@@ -1,0 +1,19 @@
+{
+  "name": "babysit-cli",
+  "version": "1.0.0",
+  "description": "Monitor long-running commands with notifications",
+  "main": "index.js",
+  "bin": {
+    "babysit": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["cli", "monitor", "notification", "command"],
+  "author": "GAMBLEG",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "node-notifier": "^10.0.1"
+  }
+}
